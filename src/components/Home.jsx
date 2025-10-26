@@ -9,7 +9,7 @@ function Home(){
 
   const handleGet = async () => {
     try {
-      const resp = await axios.get("http://localhost:3000/books");
+      const resp = await axios.get("https://mca-backend-3i1k.onrender.com/books");
       console.log(resp.data);
       setData(resp.data);
       setMsg(resp.data.msg);

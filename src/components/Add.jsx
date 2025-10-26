@@ -15,7 +15,7 @@ function Add(){
 
   const handlePost = async () => {
     try {
-      const resp = await axios.post("http://localhost:3000/books", book);
+      const resp = await axios.post("https://mca-backend-3i1k.onrender.com/books", book);
       setMsg(resp.data.msg);
     } catch (e) {
          setMsg(e.message);

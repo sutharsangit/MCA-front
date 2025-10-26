@@ -15,7 +15,7 @@ function Update(){
 
   const handlePut = async () => {
     try {
-      const resp = await axios.put(`http://localhost:3000/books/${book.id}`, {
+      const resp = await axios.put(`https://mca-backend-3i1k.onrender.com/books/${book.id}`, {
         name: book.name
       });
       setMsg(resp.data.msg);

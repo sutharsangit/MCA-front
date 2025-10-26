@@ -15,7 +15,7 @@ function Add(){
 
     const handleDelete = async () => {
     try {
-      const resp = await axios.delete(`http://localhost:3000/books/${book.id}`);
+      const resp = await axios.delete(`https://mca-backend-3i1k.onrender.com/books/${book.id}`);
       setMsg(resp.data.msg);
     } catch (e) {
          setMsg(e.message);
